@@ -31,8 +31,8 @@
 
 #### Descarga e instalación
 
-1. Ve a la sección [Releases](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/releases), haz clic en el botón "Assets" del último release y descarga el instalador de la aplicación `External Frontend` para tu sistema operativo.
-2. Instala `External Frontend` siguiendo cuidadosamente las [instrucciones](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/blob/main/ext_front_user_guide.md).
+1. Ve a la sección [Releases](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/releases), haz clic en el botón "Assets" del último release y descarga el instalador de la aplicación `Frontend` para tu sistema operativo.
+2. Instala `Frontend` siguiendo cuidadosamente las [instrucciones](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/blob/main/frontend_user_guide.md).
 
 ### Instructor
 
@@ -43,7 +43,7 @@ Si estás leyendo esto, asumimos que nuestro equipo técnico ya preparó una má
 ### Estudiante
 
 1. Espera a que tu instructor prepare una sesión para ti y te lo notifique por tu canal de comunicación (por ejemplo, Telegram o WhatsApp).
-2. Abre la aplicación `External Frontend`.
+2. Abre la aplicación `Frontend`.
 3. Ingresa tu correo electrónico y contraseña en la pantalla `Login to Genesis Aeronautica Network` (deberían haberte sido enviados por tu instructor).
 4. Si todo está correcto, verás la pantalla `Connect to Backend`.
     - Si no hay URLs de `Backend` disponibles, contacta a tu instructor. Lo más probable es que aún no haya iniciado su programa.
@@ -63,7 +63,7 @@ Necesitarás dos aplicaciones que nuestro equipo técnico debería haber configu
 2. Cuando el estudiante esté listo, inicia la sesión abriendo `Invite2Milocus`.
 3. Es posible que se te pida el correo y la contraseña de la cuenta corporativa del equipo de tierra; en ese caso, ingrésalos.
 4. Elige la misión que vas a realizar.
-5. Contacta al estudiante e indícale que abra la aplicación `External Frontend` y siga las instrucciones anteriores.
+5. Contacta al estudiante e indícale que abra la aplicación `Frontend` y siga las instrucciones anteriores.
 6. Espera hasta que todo se conecte (puede tardar un poco dependiendo de la calidad de la conexión).
 
 ## Código fuente
