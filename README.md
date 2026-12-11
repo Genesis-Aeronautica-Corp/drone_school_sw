@@ -31,8 +31,8 @@
 
 #### Download and install
 
-1. Go to [Releases](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/releases), click on the "Assets" button of the latest release and download an `External Frontend` application installer for your OS.
-2. Install `External Frontend` by carefully following the [instructions](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/blob/main/ext_front_user_guide.md).
+1. Go to [Releases](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/releases), click on the "Assets" button of the latest release and download an `Frontend` application installer for your OS.
+2. Install `Frontend` by carefully following the [instructions](https://github.com/Genesis-Aeronautica-Corp/drone_school_sw/blob/main/frontend_user_guide.md).
 
 ### Instructor
 
@@ -43,7 +43,7 @@ If you are reading this, we assume that our technical team has already prepared 
 ### Student
 
 1. Wait until your instructor prepares a session for you and lets you know about it via your communication channel (ex. Telegram or Whatsapp).
-2. Open `External Frontend` application.
+2. Open `Frontend` application.
 3. Enter your email and password on the `Login to Genesis Aeronautica Network` screen (should have been sent to you by your instructor).
 4. If everything is ok, you will see `Connect to Backend` screen.
     - If there are no `Backend` URLs available, contact your Instructor. Most likely, he hasn't started his program yet.
@@ -63,7 +63,7 @@ You will need two applications which should have been set up by our tech team on
 2. Once the student is ready, start the session by opening `Invite2Milocus`.
 3. You might be prompted with email and password for the ground teams corporate account, if so - enter it.
 4. Choose a mission you are going to serve.
-5. Contact the student and tell him to launch `External Frontend` application and follow the instructions above.
+5. Contact the student and tell him to launch `Frontend` application and follow the instructions above.
 6. Wait until everything connects (it may take some time depending on connection quality).
 
 ## Source code
